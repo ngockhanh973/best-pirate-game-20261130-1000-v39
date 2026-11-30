@@ -1,5 +1,11 @@
 # FOGDUSK — best-pirate-game-20261130-1000
 
+[![make.fun · best-pirate-game-20261130-1000](https://make.fun/badge/best-pirate-game-20261130-1000.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000)
+[![rank](https://make.fun/badge/best-pirate-game-20261130-1000/ngockhanh973/best-pirate-game-20261130-1000-v39/rank.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000/leaderboard)
+[![reward](https://make.fun/badge/best-pirate-game-20261130-1000/ngockhanh973/best-pirate-game-20261130-1000-v39/reward.svg)](https://make.fun/bounty/best-pirate-game-20261130-1000)
+
+Entry for the [make.fun "Make the best pirate game" bounty](https://make.fun/bounty/best-pirate-game-20261130-1000).
+
 A complete pirate game that plays offline in a desktop browser from its own
 files. One voyage, four moments: sail a heeled ship under a dusk moon, pick
 cargo at Copperlaw Reach, dump it to level the guns, and count the tally.
